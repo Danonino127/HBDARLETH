@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Second Month 💕</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Background floating hearts -->
+<div id="bgHearts"></div>
+
+<!-- Machine -->
+<div class="machine-wrap">
+  <div class="title">Segungo Mes</div>
+  <div class="subtitle">✦ Atrapa ✦</div>
+
+  <div class="score-row">
+    <div class="score-box">Attempts: <span id="attempts">0</span></div>
+    <div class="score-box" style="position:relative;">
+      Caught: <span id="caught">0</span>
+      <div class="caught-badge" id="caughtBadge">0</div>
+    </div>
+  </div>
+
+  <div class="machine">
+    <div class="machine-top">
+      <div class="machine-top-dot"></div>
+      <div class="machine-top-text">💕 Love Machine 💕</div>
+      <div class="machine-top-dot"></div>
+    </div>
+
+    <!-- Glass window -->
+    <div class="glass-frame" id="glassFrame">
+      <div class="rail"></div>
+
+      <!-- Claw arm -->
+      <div class="claw-arm" id="clawArm" style="left: 148px; height: 60px;">
+        <div class="claw-head">
+          <div class="finger left"></div>
+          <div class="finger mid"></div>
+          <div class="finger right"></div>
+        </div>
+      </div>
+
+      <!-- Hearts will be injected here by JS -->
+
+      <div class="drop-zone">❤ drop zone ❤</div>
+    </div>
+
+    <div class="status-msg" id="statusMsg">Mueve la garra y atrapa un corazón 💝</div>
+
+    <div class="controls">
+      <div class="move-btns">
+        <button class="btn" id="leftBtn" title="Izquierda">◀</button>
+        <button class="btn" id="rightBtn" title="Derecha">▶</button>
+      </div>
+      <button class="grab-btn" id="grabBtn">❤ Abajo</button>
+    </div>
+
+    <div class="hint" id="hintText">¡Alinea la garra con un corazón y presiona el botón!</div>
+  </div>
+</div>
+
+<!-- Note Modal (pequeña, por cada corazón) -->
+<div class="note-overlay" id="noteOverlay">
+  <div class="note-card">
+    <button class="note-close" id="noteClose">✕</button>
+    <span class="note-stamp">💌</span>
+    <span class="note-big-heart" id="noteHeart">❤️</span>
+    <div class="note-from">— un mensaje para ti —</div>
+    <div class="note-deco-line"></div>
+    <div class="note-text" id="noteText"></div>
+    <div class="note-deco-line"></div>
+    <div class="note-corner" id="noteCorner">nota #1</div>
+  </div>
+</div>
+
+<!-- Final Letter Modal (cuando atrapas todos los corazones) -->
+<div class="letter-overlay" id="letterOverlay">
+  <div class="letter-card">
+    <button class="letter-close" id="letterClose">✕</button>
+    <div class="letter-hearts-row" id="letterHeartsRow"></div>
+    <div class="letter-title">Para mi puppito 💌</div>
+    <div class="letter-deco-line"></div>
+    <div class="letter-body">
+      Te amo muchísimo. Gracias por hacerme feliz y estar conmigo en las buenas y en las malas, sobre todo por escucharme y poner de tu parte para que ambos podamos entendernos. Sé que hemos tenido algunos desacuerdos pero eso me ayuda a conocernos mejor y hacer todo lo posible para que duremos más tiempo juntos, que espero que sea para siempre. No olvides que eres una persona muy linda y que me tienes muy enamorado, eres el mejor pololo, el más lindo y mi puppito, solo mío. Gracias por hacerme parte de tu vida y espero que podamos tener nuestra familia lo más pronto posible.<br><br>
+      Te amo demasiado, de aquí hasta el más allá. 🌙
+    </div>
+    <div class="letter-deco-line"></div>
+    <div class="letter-footer">Con todo mi amor &nbsp;✨</div>
+    <div class="letter-wax">💝</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
